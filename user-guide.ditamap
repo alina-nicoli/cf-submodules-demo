@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map>
+  <title><keyword keyref="product-name"/> User Guide</title>
+  <mapref href="shared/shared-keys.ditamap" processing-role="resource-only"/>
+  <topicref href="topics/introduction.dita"/>
+  <topicref href="topics/installation.dita"/>
+  <topicref href="topics/configuration.dita"/>
+  <mapref href="modules/api-reference/api-reference.ditamap"/>
+  <topicref keyref="support"/>
+  <topichead navtitle="Glossary">
+    <mapref href="shared/glossary/glossary.ditamap"/>
+  </topichead>
+</map>

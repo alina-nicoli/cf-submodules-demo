@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="configuration">
+  <title>Configuring the reporting interval</title>
+  <taskbody>
+    <context><p>You can change how often the gateway reports from the app or with the
+      <xref href="../modules/api-reference/reference/put-config.dita">PUT /config</xref> request.</p></context>
+    <steps>
+      <step conref="../shared/reuse/common-steps.dita#common-steps/open-app"><cmd/></step>
+      <step><cmd>Tap <uicontrol>Settings &gt; Reporting interval</uicontrol> and pick a value.</cmd></step>
+    </steps>
+    <result><p>To read the new values, see <xref href="../modules/api-reference/reference/get-readings.dita"/>.</p></result>
+  </taskbody>
+</task>

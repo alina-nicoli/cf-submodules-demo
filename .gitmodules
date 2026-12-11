@@ -1,0 +1,6 @@
+[submodule "shared"]
+	path = shared
+	url = ../cf-sub-shared-content.git
+[submodule "modules/api-reference"]
+	path = modules/api-reference
+	url = ../cf-sub-api-reference.git

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="introduction">
+  <title>Introduction</title>
+  <conbody>
+    <image keyref="logo"><alt>Nimbus logo</alt></image>
+    <p>The <keyword keyref="product-name"/> by <keyword keyref="company-name"/> measures temperature, humidity and wind,
+      and sends the <term keyref="gl-telemetry">telemetry</term> to your phone.</p>
+    <p>A <term keyref="gl-gateway">gateway</term> collects the readings of up to 16 <term keyref="gl-sensor">sensors</term>.</p>
+    <note conref="../shared/reuse/warnings.dita#reuse-warnings/outdoor-note"/>
+  </conbody>
+</concept>
