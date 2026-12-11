@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="support" xml:lang="ro-RO">
+  <title>Obținerea asistenței</title>
+  <body>
+    <p>Pentru ajutor cu <keyword keyref="product-name"/>, vizitați <xref keyref="support-site"/>.</p>
+    <p><keyword keyref="company-name"/> răspunde solicitărilor de asistență în decurs de o zi lucrătoare.</p>
+  </body>
+</topic>

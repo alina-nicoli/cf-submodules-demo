@@ -3,9 +3,22 @@
     <context id="FfQOxBjWFXSbDIu" name="userguide">
         <input href="../user-guide.ditamap"/>
     </context>
+    <context id="RoUgTrAnSlAtEdK" name="userguide - RO">
+        <input href="../ro-RO/user-guide.ditamap"/>
+        <?language ro-RO?>
+        <?translation-source {"contextId":"FfQOxBjWFXSbDIu"}?>
+    </context>
     <publication id="webhelp" transtype="webhelp-responsive"/>
     <deliverable id="d-manual" name="manual">
         <context idref="FfQOxBjWFXSbDIu"/>
+        <output href="webhelp-output"/>
+        <publication idref="webhelp">
+            <param href="cf://templates/Oxygen" name="webhelp.publishing.template"/>
+            <param name="editlink.enable.edit.in.content.fusion.workspace" value="false"/>
+        </publication>
+    </deliverable>
+    <deliverable id="d-manual_-_RO-xK3pQz" name="manual - RO">
+        <context idref="RoUgTrAnSlAtEdK"/>
         <output href="webhelp-output"/>
         <publication idref="webhelp">
             <param href="cf://templates/Oxygen" name="webhelp.publishing.template"/>

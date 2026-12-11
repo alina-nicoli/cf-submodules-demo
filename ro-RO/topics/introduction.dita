@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="introduction" xml:lang="ro-RO">
+  <title>Introducere</title>
+  <conbody>
+    <image keyref="logo"><alt>Siglă Nimbus</alt></image>
+    <p><keyword keyref="product-name"/> de la <keyword keyref="company-name"/> măsoară temperatura, umiditatea și vântul
+      și trimite <term keyref="gl-telemetry">telemetria</term> pe telefonul dumneavoastră.</p>
+    <p>Un <term keyref="gl-gateway">gateway</term> colectează citirile a până la 16 <term keyref="gl-sensor">senzori</term>.</p>
+    <note conref="../shared/reuse/warnings.dita#reuse-warnings/outdoor-note"/>
+  </conbody>
+</concept>

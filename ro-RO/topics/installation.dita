@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="installation" xml:lang="ro-RO">
+  <title>Instalarea gateway-ului</title>
+  <taskbody>
+    <prereq><note conref="../shared/reuse/warnings.dita#reuse-warnings/power-warning"/></prereq>
+    <steps>
+      <step><cmd>Conectați gateway-ul la o priză electrică din apropierea routerului.</cmd></step>
+      <step conref="../shared/reuse/common-steps.dita#common-steps/open-app"><cmd/></step>
+      <step conref="../shared/reuse/common-steps.dita#common-steps/pair-gateway"><cmd/></step>
+      <step conref="../shared/reuse/common-steps.dita#common-steps/confirm-led"><cmd/></step>
+    </steps>
+    <postreq><note conref="../shared/reuse/warnings.dita#reuse-warnings/firmware-caution"/></postreq>
+  </taskbody>
+</task>

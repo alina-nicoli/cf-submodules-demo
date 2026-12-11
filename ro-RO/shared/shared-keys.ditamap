@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map xml:lang="ro-RO">
+  <title>Chei partajate</title>
+  <keydef keys="product-name"><topicmeta><keywords><keyword>Stația meteo Nimbus</keyword></keywords></topicmeta></keydef>
+  <keydef keys="company-name"><topicmeta><keywords><keyword>Nimbus Labs</keyword></keywords></topicmeta></keydef>
+  <keydef keys="support-site" href="https://support.example.com/nimbus" scope="external" format="html">
+    <topicmeta><linktext>Site-ul de asistență Nimbus</linktext></topicmeta>
+  </keydef>
+  <keydef keys="logo" href="images/logo.svg" format="svg"/>
+  <keydef keys="support" href="topics/support.dita"/>
+</map>

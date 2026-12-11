@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="put-config" xml:lang="ro-RO">
+  <title>PUT /config</title>
+  <shortdesc>Modifică intervalul de raportare și unitățile de măsură ale gateway-ului.</shortdesc>
+  <refbody>
+    <section><title>Corpul cererii</title>
+      <codeblock>{ "intervalSeconds": 60, "units": "metric" }</codeblock>
+    </section>
+  </refbody>
+</reference>

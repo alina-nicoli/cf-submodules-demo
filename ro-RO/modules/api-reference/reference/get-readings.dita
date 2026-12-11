@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="get-readings" xml:lang="ro-RO">
+  <title>GET /readings</title>
+  <shortdesc>Returnează cea mai recentă citire a fiecărui senzor asociat.</shortdesc>
+  <refbody>
+    <properties>
+      <prophead><proptype>Parametru</proptype><propvalue>Tip</propvalue><propdesc>Descriere</propdesc></prophead>
+      <property><proptype>sensor</proptype><propvalue>string</propvalue><propdesc>Doar citirile acestui senzor.</propdesc></property>
+      <property><proptype>since</proptype><propvalue>dată ISO 8601</propvalue><propdesc>Doar citirile efectuate după acest moment.</propdesc></property>
+    </properties>
+    <example><codeblock>curl -H "Authorization: Bearer TOKEN" http://192.168.1.20:8080/api/v1/readings</codeblock></example>
+  </refbody>
+</reference>

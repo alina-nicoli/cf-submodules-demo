@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Content Fusion translation index: tracks source->target translation state for incremental runs. -->
+<!-- Commit this file so future runs can detect current, stale, and missing translations. -->
+<translation-index version="1">
+  <entry lang="ro-RO"><source href="../../modules/api-reference/api-reference.ditamap" sha="679c5407a5c07345330fe822984e382f4f9bbeb8"/><target href="../../ro-RO/modules/api-reference/api-reference.ditamap" sha="52c6570f1c085736b54b0d8caa744b98fb99d623"/></entry>
+  <entry lang="ro-RO"><source href="../../modules/api-reference/reference/get-readings.dita" sha="5a8d72c708cb52c5757718d55436411d08db5715"/><target href="../../ro-RO/modules/api-reference/reference/get-readings.dita" sha="56769a20efe6068be05ac88c05c8088c5225ed7d"/></entry>
+  <entry lang="ro-RO"><source href="../../modules/api-reference/reference/overview.dita" sha="e99fe49f4d2f813a6ea922bb83ea93468a73ca26"/><target href="../../ro-RO/modules/api-reference/reference/overview.dita" sha="c0654c8417773f03e6846888d9f9fe0bcb0c6bf5"/></entry>
+  <entry lang="ro-RO"><source href="../../modules/api-reference/reference/put-config.dita" sha="0ed6f34d8c6b0be13fbb5b4603c24bb29a7dc001"/><target href="../../ro-RO/modules/api-reference/reference/put-config.dita" sha="16d95455daf16cbd85690a963b8e73f305a1dbed"/></entry>
+  <entry lang="ro-RO"><source href="../../shared/images/logo.svg" sha="04cc526dce705932ee9002bde703ff6e8140351f"/><target href="../../ro-RO/shared/images/logo.svg" sha="04cc526dce705932ee9002bde703ff6e8140351f"/></entry>
+  <entry lang="ro-RO"><source href="../../shared/reuse/common-steps.dita" sha="eb44b6025b215078900213846925e1ae8bc1f8b2"/><target href="../../ro-RO/shared/reuse/common-steps.dita" sha="58ebdbed1fda9a0aa7278437962545a741c55e93"/></entry>
+  <entry lang="ro-RO"><source href="../../shared/reuse/warnings.dita" sha="cc04751fe0338c7ef6db62e6f3643886276bc4b6"/><target href="../../ro-RO/shared/reuse/warnings.dita" sha="f211b12bf2d0fa81ce15c83795bad912c377edf0"/></entry>
+  <entry lang="ro-RO"><source href="../../shared/shared-keys.ditamap" sha="cb4fd4a468fef398710c32de0ddbddb06efc1302"/><target href="../../ro-RO/shared/shared-keys.ditamap" sha="4e82f5f00c1edbdcb8d8b7f6f86e5d5e63f04e51"/></entry>
+  <entry lang="ro-RO"><source href="../../shared/topics/support.dita" sha="98982d2117d42b3ffbe874fece7ff0be51781dbf"/><target href="../../ro-RO/shared/topics/support.dita" sha="96635f80a717658000a071f00980dc760fda4528"/></entry>
+  <entry lang="ro-RO"><source href="../../topics/configuration.dita" sha="67577b837468355d4fe481809b84531aa7622df9"/><target href="../../ro-RO/topics/configuration.dita" sha="c16d9aaf57e3acb10d59870732f8e1051faeb961"/></entry>
+  <entry lang="ro-RO"><source href="../../topics/installation.dita" sha="87f6b11a28112254cd222352fff4f87f3936b844"/><target href="../../ro-RO/topics/installation.dita" sha="c8af60e04477f4637a6422069b64356d93a40e1b"/></entry>
+  <entry lang="ro-RO"><source href="../../topics/introduction.dita" sha="1790c983e502209608ae66d288a6bc1978a84cf4"/><target href="../../ro-RO/topics/introduction.dita" sha="c99ef614e74b834534372c0e8cb40f01c62a5fa8"/></entry>
+  <entry lang="ro-RO"><source href="../../user-guide.ditamap" sha="49f8189a97bb5630026bc901e649889e02835536"/><target href="../../ro-RO/user-guide.ditamap" sha="7592018661181d409cc30be1c2d610277f7f2562"/></entry>
+</translation-index>

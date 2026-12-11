@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="api-overview" xml:lang="ro-RO">
+  <title>Prezentare generală a API-ului REST</title>
+  <conbody>
+    <p>Gateway-ul expune un API REST local la <codeph>http://&lt;gateway-ip&gt;:8080/api/v1</codeph>.</p>
+    <p>Toate răspunsurile sunt în format JSON. Autentificați-vă cu tokenul afișat în aplicație la <uicontrol>Setări &gt; API</uicontrol>.</p>
+  </conbody>
+</concept>

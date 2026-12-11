@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="reuse-warnings" xml:lang="ro-RO">
+  <title>Avertismente reutilizabile</title>
+  <body>
+    <note id="power-warning" type="warning">Deconectați gateway-ul de la sursa de alimentare înainte de a-i deschide carcasa.</note>
+    <note id="outdoor-note" type="note">Montați senzorii de exterior la cel puțin 1,5&#160;m deasupra solului și ferit de lumina directă a soarelui.</note>
+    <note id="firmware-caution" type="caution">Nu deconectați gateway-ul în timp ce se execută o actualizare de firmware.</note>
+  </body>
+</topic>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="common-steps" xml:lang="ro-RO">
+  <title>Pași reutilizabili</title>
+  <taskbody>
+    <steps>
+      <step id="open-app"><cmd>Deschideți aplicația <keyword keyref="product-name"/> pe telefon.</cmd></step>
+      <step id="pair-gateway"><cmd>Atingeți <uicontrol>Adăugare dispozitiv</uicontrol> și țineți apăsat butonul de asociere al gateway-ului timp de 3 secunde.</cmd></step>
+      <step id="confirm-led"><cmd>Așteptați până când LED-ul de stare devine verde continuu.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

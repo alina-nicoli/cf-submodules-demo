@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="configuration" xml:lang="ro-RO">
+  <title>Configurarea intervalului de raportare</title>
+  <taskbody>
+    <context><p>Puteți modifica frecvența cu care raportează gateway-ul din aplicație sau cu cererea
+      <xref href="../modules/api-reference/reference/put-config.dita">PUT /config</xref>.</p></context>
+    <steps>
+      <step conref="../shared/reuse/common-steps.dita#common-steps/open-app"><cmd/></step>
+      <step><cmd>Atingeți <uicontrol>Setări &gt; Interval de raportare</uicontrol> și alegeți o valoare.</cmd></step>
+    </steps>
+    <result><p>Pentru a citi noile valori, consultați <xref href="../modules/api-reference/reference/get-readings.dita"/>.</p></result>
+  </taskbody>
+</task>
